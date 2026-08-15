@@ -1,0 +1,13 @@
+{
+  "run_id": "replay-session-expired",
+  "kind": "hard_failure",
+  "capability_id": "lookup_member_savings_balance",
+  "step_id": "session_expired",
+  "business_outcome": null,
+  "outputs": {},
+  "error_code": "session_expired",
+  "expected": "live session",
+  "observed": "url=http://127.0.0.1:56887/?tenant=lakeside&expired=1 screenshot=evidence/runs/replay-session-expired/fail-session_expired.png",
+  "message": "recovery rule session_expired is a hard failure",
+  "evidence_dir": "evidence/runs/replay-session-expired"
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "replay-success",
+  "kind": "success",
+  "capability_id": "lookup_member_savings_balance",
+  "step_id": null,
+  "business_outcome": null,
+  "outputs": {
+    "member_name": "A. Rivera",
+    "savings_account_id": "SV-10001-01",
+    "savings_balance": "4218.55"
+  },
+  "error_code": null,
+  "expected": null,
+  "observed": null,
+  "message": "",
+  "evidence_dir": "evidence/runs/replay-success"
+}

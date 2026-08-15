@@ -1,0 +1,3 @@
+{"ts": "2026-08-13T16:28:11+00:00", "event": "replay_start", "capability": "lookup_member_savings_balance", "version": 1, "inputs": ["base_url", "member_id", "expired", "tenant"]}
+{"ts": "2026-08-13T16:28:11+00:00", "event": "recovery", "rule": "session_expired", "op": "hard_failure"}
+{"ts": "2026-08-13T16:28:11+00:00", "event": "hard_failure", "step": "session_expired", "code": "session_expired", "message": "recovery rule session_expired is a hard failure", "expected": "live session", "observed": "url=http://127.0.0.1:56887/?tenant=lakeside&expired=1 screenshot=evidence/runs/replay-session-expired/fail-session_expired.png"}

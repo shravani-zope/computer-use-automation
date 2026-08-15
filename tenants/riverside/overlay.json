@@ -1,0 +1,27 @@
+{
+  "tenant": "riverside",
+  "app_family": "summit_core_mis",
+  "notes": "Same vendor product, different chrome labels. Locators keyed by control_id so the base artifact is reused, not re-recorded.",
+  "locators": {
+    "member_search_input": {
+      "by": "role",
+      "role": "textbox",
+      "name": "Member #",
+      "exact": true,
+      "frame": "work"
+    },
+    "search_button": {
+      "by": "role",
+      "role": "button",
+      "name": "Find",
+      "exact": true,
+      "frame": "work"
+    },
+    "open_member_link": {
+      "by": "row_link",
+      "cell_equals_input": "member_id",
+      "link_name": "Select",
+      "frame": "work"
+    }
+  }
+}

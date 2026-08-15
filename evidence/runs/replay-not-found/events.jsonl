@@ -1,0 +1,6 @@
+{"ts": "2026-08-13T16:28:08+00:00", "event": "replay_start", "capability": "lookup_member_savings_balance", "version": 1, "inputs": ["base_url", "member_id", "tenant"]}
+{"ts": "2026-08-13T16:28:08+00:00", "event": "locator_used", "step": "s1", "control_id": "member_search_input", "by": "role", "name": "Member Number"}
+{"ts": "2026-08-13T16:28:08+00:00", "event": "step_ok", "step": "s1", "op": "fill"}
+{"ts": "2026-08-13T16:28:08+00:00", "event": "locator_used", "step": "s2", "control_id": "search_button", "by": "role", "name": "Search"}
+{"ts": "2026-08-13T16:28:08+00:00", "event": "step_ok", "step": "s2", "op": "click"}
+{"ts": "2026-08-13T16:28:08+00:00", "event": "business_outcome", "code": "member_not_found", "step": "s3"}

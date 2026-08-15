@@ -1,0 +1,13 @@
+{
+  "run_id": "replay-not-found",
+  "kind": "business_outcome",
+  "capability_id": "lookup_member_savings_balance",
+  "step_id": "s3",
+  "business_outcome": "member_not_found",
+  "outputs": {},
+  "error_code": null,
+  "expected": null,
+  "observed": null,
+  "message": "member_not_found",
+  "evidence_dir": "evidence/runs/replay-not-found"
+}

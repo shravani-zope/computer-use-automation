@@ -1,0 +1,13 @@
+{
+  "run_id": "replay-permission-denied",
+  "kind": "business_outcome",
+  "capability_id": "lookup_member_savings_balance",
+  "step_id": "s4",
+  "business_outcome": "permission_denied",
+  "outputs": {},
+  "error_code": null,
+  "expected": null,
+  "observed": null,
+  "message": "permission_denied",
+  "evidence_dir": "evidence/runs/replay-permission-denied"
+}

@@ -1,0 +1,11 @@
+{
+  "allowed_hosts": ["127.0.0.1", "localhost"],
+  "allowed_url_prefixes": ["http://127.0.0.1:8765", "http://localhost:8765"],
+  "allowed_actions": ["click", "fill", "press", "extract", "dismiss", "wait", "done", "escalate"],
+  "risky_name_substrings": ["submit", "confirm", "post", "transfer", "open sub-account", "close account"],
+  "irreversible_name_substrings": ["close account", "post transaction", "wire", "delete"],
+  "on_risky": "escalate",
+  "on_irreversible": "block",
+  "on_off_allowlist": "block",
+  "deny_name_substrings": ["log off", "log out", "sign off"]
+}

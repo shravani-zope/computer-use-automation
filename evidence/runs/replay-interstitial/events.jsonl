@@ -1,0 +1,10 @@
+{"ts": "2026-08-13T16:28:10+00:00", "event": "replay_start", "capability": "lookup_member_savings_balance", "version": 1, "inputs": ["base_url", "member_id", "interstitial", "tenant"]}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "recovery", "rule": "dismiss_maintenance", "op": "click"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "locator_used", "step": "s1", "control_id": "member_search_input", "by": "role", "name": "Member Number"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "step_ok", "step": "s1", "op": "fill"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "locator_used", "step": "s2", "control_id": "search_button", "by": "role", "name": "Search"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "step_ok", "step": "s2", "op": "click"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "locator_used", "step": "s3", "control_id": "open_member_link", "by": "row_link", "name": null}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "step_ok", "step": "s3", "op": "click"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "step_ok", "step": "s4", "op": "extract"}
+{"ts": "2026-08-13T16:28:10+00:00", "event": "replay_success", "outputs": {"member_name": "[REDACTED]", "savings_account_id": "[REDACTED]", "savings_balance": "[REDACTED]"}}
